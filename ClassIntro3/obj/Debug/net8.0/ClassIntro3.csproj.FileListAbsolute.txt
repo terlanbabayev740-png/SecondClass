@@ -1,0 +1,14 @@
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\obj\Debug\net8.0\ClassIntro3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\obj\Debug\net8.0\ClassIntro3.AssemblyInfoInputs.cache
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\obj\Debug\net8.0\ClassIntro3.AssemblyInfo.cs
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\obj\Debug\net8.0\ClassIntro3.csproj.CoreCompileInputs.cache
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\bin\Debug\net8.0\ClassIntro3.exe
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\bin\Debug\net8.0\ClassIntro3.deps.json
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\bin\Debug\net8.0\ClassIntro3.runtimeconfig.json
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\bin\Debug\net8.0\ClassIntro3.dll
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\bin\Debug\net8.0\ClassIntro3.pdb
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\obj\Debug\net8.0\ClassIntro3.dll
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\obj\Debug\net8.0\refint\ClassIntro3.dll
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\obj\Debug\net8.0\ClassIntro3.pdb
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\obj\Debug\net8.0\ClassIntro3.genruntimeconfig.cache
+C:\Users\Terlan\source\repos\ClassIntro3\ClassIntro3\obj\Debug\net8.0\ref\ClassIntro3.dll

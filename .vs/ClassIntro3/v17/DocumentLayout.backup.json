@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Terlan\\source\\repos\\ClassIntro3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A29A6501-BBD4-48B3-8F5F-901C052A9BF1}|ClassIntro3\\ClassIntro3.csproj|c:\\users\\terlan\\source\\repos\\classintro3\\classintro3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A29A6501-BBD4-48B3-8F5F-901C052A9BF1}|ClassIntro3\\ClassIntro3.csproj|solutionrelative:classintro3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A29A6501-BBD4-48B3-8F5F-901C052A9BF1}|ClassIntro3\\ClassIntro3.csproj|c:\\users\\terlan\\source\\repos\\classintro3\\classintro3\\airplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A29A6501-BBD4-48B3-8F5F-901C052A9BF1}|ClassIntro3\\ClassIntro3.csproj|solutionrelative:classintro3\\airplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "airPlane.cs",
+              "DocumentMoniker": "C:\\Users\\Terlan\\source\\repos\\ClassIntro3\\ClassIntro3\\airPlane.cs",
+              "RelativeDocumentMoniker": "ClassIntro3\\airPlane.cs",
+              "ToolTip": "C:\\Users\\Terlan\\source\\repos\\ClassIntro3\\ClassIntro3\\airPlane.cs",
+              "RelativeToolTip": "ClassIntro3\\airPlane.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:51:42.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Terlan\\source\\repos\\ClassIntro3\\ClassIntro3\\Program.cs",
+              "RelativeDocumentMoniker": "ClassIntro3\\Program.cs",
+              "ToolTip": "C:\\Users\\Terlan\\source\\repos\\ClassIntro3\\ClassIntro3\\Program.cs*",
+              "RelativeToolTip": "ClassIntro3\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:49:33.532Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
